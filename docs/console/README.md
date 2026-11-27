@@ -1,6 +1,6 @@
 # Console
 
-> 公开文档（2026-11-27，America/New_York，EST）。入口对齐尚未完成；本仓不宣称托管 Console 入口已开。
+> 公开文档（2026-11-27，America/New_York，EST）。托管 Console 入口已可登录，文档所写最小开发者路径已走通可用。不等于发 npm、开源 Console 或拉人。
 
 ## 调用约定
 
@@ -34,4 +34,4 @@ C-32 的 `store`／`cohort` 通道、C-34／C-35 的 `cohort` 通道虽在可对
 - 创建后读回 `creation_mode` 可能为空（Studio S-20，见 `../studio.md`）。
 - C-56 测试证据：`pass` 与 `runs_done`／`last_run_at` 可能不一致（`testing.md`）。
 - 回放与 Runtime：代表样本共同超窗；X3 转写异常与首声样本差异（`testing.md`、`runtime-edit-and-ab.md`、`../virtual-glasses.md`）。
-- Runtime 编辑与 A／B 对比：快照已有、前端在用，但入口对齐完成前不视为 LIVE 已稳定（`runtime-edit-and-ab.md`）。
+- Runtime 编辑与 A／B 对比：快照已有；2026-11-27 登录后可以看到 Reality Runtime 编辑界面，仍不视为 LIVE 已稳定（`runtime-edit-and-ab.md`）。

@@ -1,6 +1,6 @@
 # aios-experience-hello（薄 skill，打法说明）
 
-本稿随公开仓 KevinAIOS/glass-platform-docs 发布。入口对齐尚未完成；本仓不宣称托管 Console 入口已开。
+本稿随公开仓 KevinAIOS/glass-platform-docs 发布。托管 Console 入口已可登录，文档所写最小开发者路径已走通可用。不等于发 npm、开源 Console 或拉人。
 
 这不是第二套运行时，也不要直接裸调 API。调用请走第一版 MCP 工具（候选包 `@aios-glass/developer`），或候选客户端的等价方法。
 

@@ -1,6 +1,6 @@
 # Console · 发布到只给自己、自用安装链接、观察
 
-> 公开文档（2026-11-27，America/New_York，EST）。入口对齐尚未完成；本仓不宣称托管 Console 入口已开。
+> 公开文档（2026-11-27，America/New_York，EST）。托管 Console 入口已可登录，文档所写最小开发者路径已走通可用。不等于发 npm、开源 Console 或拉人。
 
 ## 调用约定
 
@@ -22,9 +22,9 @@
 
 发布错误码（快照）：`PUBLISH_NOT_READY`（409，发布检查未过，`message` 列出阻断项）、`RELEASE_NOT_FOUND`（404）、`RELEASE_NOT_DISTRIBUTABLE`（409）、`RELEASE_SOURCE_CONFLICT`（422）、`CHANNEL_EMPTY`（409）、`ALREADY_CURRENT`（409）、`ROLLBACK_CHANNEL_UNKNOWN`（409）、`WORK_NOT_FOUND`（404）。
 
-发布前检查：MCP 首版用 Studio 的 `GET …/publish-readiness`（S-40，见 `../studio.md`），不换用 C-31。C-31 面向「从验过的 Runtime 修订发布」，与 `runtime-edit-and-ab.md` 配合；在入口对齐完成前同样不视为 LIVE 已稳定。
+发布前检查：MCP 首版用 Studio 的 `GET …/publish-readiness`（S-40，见 `../studio.md`），不换用 C-31。2026-11-27 在托管入口走通最小路径时，S-40 `GET /api/v1/platform/studio/projects/{id}/publish-readiness` 返回 HTTP 200；当时没有调用 C-31。C-31 面向「从验过的 Runtime 修订发布」，与 `runtime-edit-and-ab.md` 配合，仍不视为 LIVE 已稳定。
 
-已有回执：C-32 在 2026-11-13 LIVE 最小路径上以 `channel=self` 返回 200（历史结果）：`status: private`，通道只有 `self`。
+已有回执：C-32 在 2026-11-13 LIVE 最小路径上以 `channel=self` 返回 200（历史结果）：`status: private`，通道只有 `self`。2026-11-27 再次走通时，把该次作品只发到本账号「只给自己」，版本 `v0.1.0`，没有发到商店。
 
 ## 自用安装链接（C-36–C-39）
 
@@ -42,6 +42,7 @@
 - 创建响应里的 `token`、`url` 是兑换用的一次性原值：**不要写进文档、回执、日志或聊天**，本页也不示例。`token_hint`、`redeemed_device` 只写字段名。
 - MCP `create_self_install_link` 默认只返回摘要（`link_id`、`channel`、`version`、`status`、`release_id`、`created_at`、`expires_at`、`url_present`、`token_present`），一次性原值不进摘要（`../mcp.md`）。
 - 本批不执行兑换，相关边界见[缺口表](../gaps.md)。
+- 2026-11-27 走通最小路径时，在界面创建了自用安装码。安装码是一次性、短时有效的，本文档不写码值，也不写任何 `aios://install/…` 链接。
 
 已有回执：C-36 在 2026-11-13 LIVE 上以 `self` 返回 200（历史结果；回执不含兑换值，未兑换、未真机安装）。
 
@@ -56,4 +57,5 @@
 ## 已知限制
 
 - 快照新增的 ship +2 条具体是哪两条，2026-11-13 原文无法判定；本页按快照全部列出。
-- C-32 的可选字段（`source_revision` 等）与 C-31 在入口对齐完成前不视为 LIVE 已稳定；只用 `{channel, version, release_notes}` 的旧请求体在 2026-11-13 LIVE 上走通过。
+- C-32 的可选字段（`source_revision` 等）与 C-31 仍不视为 LIVE 已稳定；2026-11-27 走通的是只给自己的自用发布。只用 `{channel, version, release_notes}` 的旧请求体在 2026-11-13 LIVE 上走通过。
+- 部分观察／表现／导出界面仍可能显示「还没接」；2026-11-27 走通最小路径时见过这类提示，不把它写成已经可用。

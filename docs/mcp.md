@@ -1,10 +1,10 @@
 # 首版开发者 MCP 与薄 skill
 
-> 公开文档（2026-11-27，America/New_York，EST）。入口对齐尚未完成；本仓不宣称托管 Console 入口已开。
+> 公开文档（2026-11-27，America/New_York，EST）。托管 Console 入口已可登录，文档所写最小开发者路径已走通可用。不等于发 npm、开源 Console 或拉人。
 
 ## 调用约定
 
-候选在 [`packages/developer/`](../packages/developer/README.md)，拟用包名 `@aios-glass/developer`，保留 `private: true`，Apache-2.0 仅内部预置，不发 npm。基址沿用[总约定](conventions.md)，客户端用 `Authorization: Bearer` 复用已开通登录态、只处理本人作品。MCP 启动使用显式的 `AIOS_TOKEN` 或 `AIOS_SESSION_FILE`，无默认会话路径；没有独立鉴权端点。账号密钥、托管测试、发布与安装服务留云。发布和链接固定 `channel=self`。LIVE 与验收快照尚未对账；入口对齐尚未完成。本包不是公开 SDK 侧载路径，不进入 `glass-sdk`，也不是第二批 `docs/api/13-mcp.md` 的 Hub 管理 MCP。
+包在 [`packages/developer/`](../packages/developer/README.md)，包名 `@aios-glass/developer`，保留 `private: true`，许可 Apache-2.0，不发 npm。基址沿用[总约定](conventions.md)，客户端用 `Authorization: Bearer` 复用已开通登录态、只处理本人作品。MCP 启动使用显式的 `AIOS_TOKEN` 或 `AIOS_SESSION_FILE`，无默认会话路径；没有独立鉴权端点。账号密钥、托管测试、发布与安装服务留云。发布和链接固定 `channel=self`。2026-11-27 已在托管入口把文档所写最小路径走通（发布前检查走 S-40，不是 C-31）；这不等于全部 LIVE 路由已对齐。本包不是公开 SDK 侧载路径，不进入 `glass-sdk`，也不是第二批 `docs/api/13-mcp.md` 的 Hub 管理 MCP。
 
 ## 八个工具
 

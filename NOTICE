@@ -9,10 +9,12 @@ Licensed under the Apache License, Version 2.0 (see LICENSE).
 发布说明 / Publication note
 ---------------------------
 本仓库于 2026-11-27（America/New_York）按授权公开，许可 Apache-2.0。
-入口对齐尚未完成；本仓不宣称托管 Console 入口已开。
-This repository is published under Apache-2.0. Hosted Console entry
-alignment is not complete; this repository does not claim that the
-entry is open.
+同日托管 Console 入口已可登录，文档所写最小开发者路径已走通可用。
+不等于发 npm、开源 Console 或拉人，也不表示平台已全部完成或全部 API 已对齐。
+This repository is published under Apache-2.0. The hosted Console entry
+is signed-in usable for the documented minimum developer path. That is
+not a claim that every API is aligned, or that npm, Console source, or
+outreach are in scope.
 
 内部来源边界 / Internal source boundary
 ---------------------------------------

@@ -1,6 +1,6 @@
 # 账号：复用已开通登录态
 
-> 公开文档（2026-11-27，America/New_York，EST）。入口对齐尚未完成；本仓不宣称托管 Console 入口已开。
+> 公开文档（2026-11-27，America/New_York，EST）。托管 Console 入口已可登录，文档所写最小开发者路径已走通可用。不等于发 npm、开源 Console 或拉人。
 
 ## 调用约定
 

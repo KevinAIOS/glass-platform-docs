@@ -1,6 +1,6 @@
 # 第三批：开发者平台与留云调用面——导读
 
-> 公开文档（2026-11-27，America/New_York，EST）。入口对齐尚未完成；本仓不宣称托管 Console 入口已开。
+> 公开文档（2026-11-27，America/New_York，EST）。托管 Console 入口已可登录，文档所写最小开发者路径已走通可用。不等于发 npm、开源 Console 或拉人。
 
 ## 读者
 
@@ -47,5 +47,5 @@ Console 分组文件：`identity-and-credit.md`、`authoring.md`、`publish-and-
 ## 状态词
 
 - **快照已有**：路径与字段在验收快照中核到。
-- **LIVE 对账尚未完成**：入口对齐尚未完成；LIVE 部署是否已跑在该快照上尚未核清；新增路由尤其不得视为 LIVE 已稳定。
+- **托管入口已可登录，最小路径已走通**：见根 README 与 `conventions.md`。不等于全部 LIVE 路由已对齐；新增或未走通的路由仍不得视为 LIVE 已稳定。
 - **已核对／仍缺／无法核对或不在本切版**：见 `gaps.md`。

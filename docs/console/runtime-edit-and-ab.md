@@ -1,8 +1,8 @@
 # Console · Runtime 编辑与 A／B 对比
 
-> 公开文档（2026-11-27，America/New_York，EST）。入口对齐尚未完成；本仓不宣称托管 Console 入口已开。
+> 公开文档（2026-11-27，America/New_York，EST）。托管 Console 入口已可登录，文档所写最小开发者路径已走通可用。不等于发 npm、开源 Console 或拉人。
 
-> **快照已有、LIVE 对账见 `../gaps.md`。** 本页 10 条路由在验收快照 `kele-console@0e21422315af5294749fcde59478bf92350f0f4c` 中存在，Console 前端也在使用（`RealityRuntimeEditor.tsx`、`RealityComparison.tsx`）。但它们是 2026-11-13 之后新增的；在入口对齐完成、LIVE 与快照对账之前，**不得把它们视为 LIVE 上已经稳定可调用**。本页写的是快照上的调用形状，不是 LIVE 可用性承诺。
+> **快照已有；登录后可以看到相关编辑界面，但仍不得视为 LIVE 上已经稳定可调用。** 本页 10 条路由在验收快照 `kele-console@0e21422315af5294749fcde59478bf92350f0f4c` 中存在，Console 前端也在使用（`RealityRuntimeEditor.tsx`、`RealityComparison.tsx`）。2026-11-27 登录托管入口后可以看到 Reality Runtime 编辑界面，但本次最小路径没有把这些路由当作已稳定可调用。本页写的是快照上的调用形状，不是 LIVE 可用性承诺。详见 `../gaps.md`。
 
 ## 调用约定
 
@@ -37,11 +37,11 @@
 | C-108 | GET | `/reality-comparisons/{comparison_id}` | 单次对比，含两臂（`arms.a`、`arms.b`）状态与保存的可视回执 |
 | C-109 | POST | `/reality-comparisons/{comparison_id}/stop` | 停止对比 |
 
-对比完成后，可在发布时把某一臂作为测试来源：C-32 的可选字段 `comparison`（`comparison_id`、`arm`）配合 `source_revision`（见 `publish-and-install.md`）。这条组合同样在入口对齐完成前不视为 LIVE 已稳定。
+对比完成后，可在发布时把某一臂作为测试来源：C-32 的可选字段 `comparison`（`comparison_id`、`arm`）配合 `source_revision`（见 `publish-and-install.md`）。这条组合同样不视为 LIVE 已稳定。
 
 ## 已知限制
 
-- **LIVE 未对账**：见页首。若 LIVE 仍是 2026-11-13 那一版，本页路由在 LIVE 上可能不存在。
+- **可见不等于已稳定**：见页首。2026-11-27 登录后可以看到 Reality Runtime 编辑界面，但本页路由仍不视为 LIVE 已稳定可调用。公开 OpenAPI 目录在同日上午仍是旧的 345 条，不能单独证明这些路由存在或缺失。
 - **超窗**：默认与自定义 Runtime 的真实回放均已完成，代表样本共同超窗。已知限制，不是否决项。
 - **X3 转写异常与首声样本差异**：按原始结果保留；对比中涉及 X3 来源录制时，两臂差异可能部分来自转写与首声样本，而非 Runtime 本身。
 - `runtime_variant=default` 依赖平台默认 Runtime 的当期版本；同一 `source_revision` 在不同时期用 `default` 跑，结果可能不同。

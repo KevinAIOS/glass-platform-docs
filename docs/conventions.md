@@ -1,6 +1,6 @@
 # 调用约定、鉴权与留云（总述）
 
-> 公开文档（2026-11-27，America/New_York，EST）。入口对齐尚未完成；本仓不宣称托管 Console 入口已开。
+> 公开文档（2026-11-27，America/New_York，EST）。托管 Console 入口已可登录，文档所写最小开发者路径已走通可用。不等于发 npm、开源 Console 或拉人。
 
 本章是各章调用约定的总述。各专章只补本类差异，不另发明鉴权。
 
@@ -9,7 +9,7 @@
 - API 基址：`https://api.kevinaios.com:8443`。
 - 前端挂载：`CONSOLE_BASE=/console/`。
 - 所有业务路径以 `/api/v1` 开头。Console 前端统一经 `/api/v1` + `Authorization: Bearer` 发请求（快照 `console/src/lib/api.ts`）。
-- **入口对齐尚未完成。** 默认挂载即上述基址与 `CONSOLE_BASE=/console/`，但本仓不宣称该地址已是已放出的验收入口，也不承诺 LIVE 已跑在验收快照上（见第 8 节）。本机开发代理端口不是对外基址。
+- 托管入口：`https://api.kevinaios.com:8443/console/`。2026-11-27 已登录并把文档所写最小开发者路径走通，该入口对这条路径可用。这不等于全部 API 已对齐，也不等于发 npm、开源 Console 或拉人（见第 8 节与 `gaps.md`）。本机开发代理端口不是对外基址。
 
 前缀一览：
 
@@ -70,12 +70,12 @@
 ## 8. LIVE 与快照
 
 - 文档路径与字段以验收快照 `kele-console@0e21422315af5294749fcde59478bf92350f0f4c` 为准。
-- LIVE 部署是否已跑在这一份快照上，本批**尚未对账**。**入口对齐尚未完成**：对外 `https://api.kevinaios.com:8443` 目前仍是 2026-10-10 旧前端（入口脚本 `index-BC_zefRV.js`）与 345 条 API，缺少验收快照中的 C-31 `release-readiness` 等路由。托管 Console 网页端部署由 Kevin 自行负责，本仓不宣称入口已开。
-- 快照相对 2026-11-13 新增的路由（Runtime 编辑、A／B 对比、虚拟眼镜 phone／playback／conversation／members、测试记忆等）**在 LIVE 上可能还不存在**，在入口对齐完成前不得视为 LIVE 已稳定可调用。
+- 2026-11-27，托管入口已可登录，最小开发者路径已走通可用。公开 OpenAPI 目录（`https://api.kevinaios.com:8443/openapi.json`）在同日上午匿名检查时仍是旧的 345 条；目录过期不能证明路由不存在，但也不能当成已更新。本仓不把全部快照路由写成 LIVE 已对齐。
+- 快照相对 2026-11-13 新增的路由（Runtime 编辑、A／B 对比、虚拟眼镜 phone／playback／conversation／members、测试记忆等）：登录后可以看到部分相关界面（如 Reality Runtime 编辑），但仍不得视为 LIVE 上已经稳定可调用。
 
 ## 9. 不出现在任何正文中的材料
 
-验证码、手机号、邮箱值、token、ticket、webhook 签名密钥、兑换 URL 全文、生产密钥、session 文件内容、第三方连接器凭证。凭据类路径参数一律写成 `{…}`。响应中带一次性原值的接口（C-36 安装链接、C-118 webhook 创建、V-2／V-13 虚拟眼镜票据）在对应章写明「只出现一次、不示例」。
+验证码、手机号、邮箱值、token、ticket、webhook 签名密钥、兑换 URL 全文、自用安装码原值、`aios://install/…` 链接、生产密钥、session 文件内容、第三方连接器凭证。凭据类路径参数一律写成 `{…}`。响应中带一次性原值的接口（C-36 安装链接、C-118 webhook 创建、V-2／V-13 虚拟眼镜票据）在对应章写明「只出现一次、不示例」。
 
 ## 10. 错误形状
 
