@@ -1,0 +1,55 @@
+开发者平台与留云调用面文档（glass-platform-docs）
+Developer platform and cloud-retained call surface documentation,
+plus an MCP client prepared from the internal package aios-developer-v0.
+
+Copyright 2026 Kevin AIOS（陈子恒）
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+发布说明 / Publication note
+---------------------------
+本仓库于 2026-11-27（America/New_York）按授权公开，许可 Apache-2.0。
+入口对齐尚未完成；本仓不宣称托管 Console 入口已开。
+This repository is published under Apache-2.0. Hosted Console entry
+alignment is not complete; this repository does not claim that the
+entry is open.
+
+内部来源边界 / Internal source boundary
+---------------------------------------
+文档对照的真源是私有仓 KevinAIOS/kele-console 的验收快照
+（0e21422315af5294749fcde59478bf92350f0f4c）。本仓只公开文档与清理后的
+MCP 客户端，不含该私有仓源码，也不含 Hub、Gateway、Console 前端实现。
+The documentation was checked against a private acceptance snapshot. This
+repository contains only documentation and a cleaned MCP client. It does
+not contain that private repository's source, nor Hub, Gateway or Console
+frontend implementations.
+
+与已公开仓的关系 / Related public repositories
+----------------------------------------------
+设备契约（KevinAIOS/glass-contract）、体验编写面与 SDK（KevinAIOS/glass-sdk）、
+Host↔运行时契约与第二批 docs/api/（KevinAIOS/host-runtime-contract），以及
+KevinAIOS/reality-runtime、KevinAIOS/agent-runtime、KevinAIOS/glass-host
+是另外的已公开仓。本仓只引用，不重新分发那些仓的已冻正文或实现。
+本仓标签 platform-api-v0.1.0 只标记本批文档与客户端，与上述仓的
+v0.1.0 或 contract-v0.1.0 不是同一份东西。
+
+第三方 / Third-party
+--------------------
+文档本身不含第三方源码。
+packages/developer/ 运行时依赖（以 npm 安装，不随本仓再分发）：
+  - @modelcontextprotocol/sdk  —  MIT License
+  - zod                        —  MIT License
+开发依赖（仅构建用）：
+  - typescript                 —  Apache License 2.0
+  - @types/node                —  MIT License
+  - tsx                        —  MIT License
+各依赖的完整许可证以其发布包内的 LICENSE 文件为准。
+
+商标 / Trademarks
+-----------------
+"Mentra"、"MentraOS" 及相关标识是其各自所有者的商标。本仓库及其衍生作品
+不得使用 Mentra 商标作为产品名、包名或品牌，也不得暗示与 Mentra 存在
+关联或获得其认可。Apache-2.0 第 6 条不授予商标使用权。
+"Mentra", "MentraOS" and related marks are trademarks of their respective
+owners. This repository must not use them as a product, package or brand
+name. Section 6 of the Apache License 2.0 grants no trademark rights.
